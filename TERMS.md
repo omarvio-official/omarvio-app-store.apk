@@ -1,35 +1,32 @@
-# OMARVIO App Store — Terms & Conditions
+# OMARVIO App Store — Multi-Platform Terms & Conditions
 
 **Effective Date:** December 2026
+**Publisher:** OMARVIO GLOBAL LTD.
 **Official Web Store:** [https://omarvio-app.pages.dev](https://omarvio-app.pages.dev)
-**Contact & Legal Inquiries:** `omarvio.official@gmail.com`
+**Legal & DMCA Contact:** `omarvio.official@gmail.com`
 
-By accessing **OMARVIO App Store** on the web (`omarvio-app.pages.dev`) or using the official **Android APK** (`app.omarvio.appstore`), you agree to the following Terms & Conditions.
+By accessing **OMARVIO App Store** (`omarvio-app.pages.dev`) or installing any official **OMARVIO client** for **Android (`.apk`), Windows (`.exe`/`.msi`), or Linux (`.AppImage`/`.deb`)**, you agree to these Terms & Conditions.
 
 ---
 
-## 1. Platform Role & Scope
-- OMARVIO App Store is an independent software discovery and verified release distribution hub covering **Android, Windows, Linux, and Web (PWA)**.
-- OMARVIO distributes its own official first-party clients and indexes publicly verified open-source and official vendor software releases directly from trusted upstream sources.
+## 1. Platform Scope & Distribution Role
+- OMARVIO App Store provides verified software discovery and direct installer distribution across **Android, Windows, Linux, and Web (PWA)**.
+- Only compiled consumer client installers, signed release verification files, company promotional media (`assets/omarvio-poster.png`), and public legal/user documentation (`README.md`, `PRIVACY.md`, `TERMS.md`, `SECURITY.md`) are published in the public release repository.
+- Application source code, backend services, edge workers, and administrative control planes remain exclusive private proprietary property of **OMARVIO GLOBAL LTD.**
 
 ## 2. Acceptable Consumer Use
-- You may browse, search, bookmark, and download listed software for lawful personal or organizational use.
-- Automated scraping, abusive bot traffic, DDoS/flooding, brute-force attacks, or attempting to bypass Cloudflare edge rate limits and security guards is strictly prohibited.
-- Users are encouraged to confirm OS compatibility (Android ABI, Windows x64, Linux `.AppImage`/`.flatpakref`, or Web browser) and inspect provided SHA-256 verification badges before installing third-party binaries.
+- Consumers may browse, search, bookmark, verify SHA-256 signatures, and download software for lawful personal or organizational use.
+- Automated scraping, abusive traffic bursts, DDoS attacks, credential probing, or bypassing edge security limits is strictly forbidden.
+- Users must verify operating-system compatibility and inspect `SHA256SUMS.txt` / signing fingerprints prior to installing third-party executables.
 
-## 3. Strict Publisher & Security Policy
-Developers or submitters listing applications on OMARVIO must strictly comply with the following rules:
-1. **Zero Malware & Zero Tampering:** Uploading spyware, trojans, ransomware, crypto-miners, modified/cracked ("warez") binaries, or hidden adware SDKs is strictly forbidden and results in immediate permanent removal and ban.
-2. **Authentic Origins:** Download URLs must point to verifiable, official HTTPS release endpoints (official developer CDN, GitHub Releases, F-Droid, Flathub, etc.) with accurate version and permission disclosures.
-3. **Honest Metadata:** Impersonating another developer, brand, or official app package is strictly prohibited.
+## 3. Publisher & Malware Zero-Tolerance Policy
+1. **Zero Malware & Tampering:** Spyware, trojans, ransomware, crypto-miners, cracked/modified ("warez") binaries, and undisclosed adware are permanently banned.
+2. **Authentic HTTPS Origins:** Software links must resolve to verifiable upstream official CDNs, GitHub Releases, F-Droid, or Flathub endpoints.
+3. **Accurate Metadata & No Impersonation:** Impersonating trademarks, developers, or misrepresenting app permissions results in immediate removal.
 
-## 4. Intellectual Property, Copyright & DMCA Takedowns
-- All third-party trademarks, application names, icons, and software packages remain the sole intellectual property of their respective owners and developers, governed by their stated licenses (MIT, GPL, Apache-2.0, proprietary EULAs, etc.).
-- Only public compiled client builds and user documentation (`README.md`, `PRIVACY.md`, `TERMS.md`, `SECURITY.md`) are published openly; private backend infrastructure and proprietary server software remain protected intellectual property of **OMARVIO**.
-- If you are a copyright holder or developer and want a listing updated or removed, email **`omarvio.official@gmail.com`** with the package identifier and official ownership proof for prompt action.
+## 4. Intellectual Property & DMCA Takedowns
+- Listed third-party applications, icons, and trademarks remain the intellectual property of their respective owners under their stated licenses (MIT, GPL, Apache-2.0, EULA, etc.).
+- Copyright holders requesting attribution updates or DMCA takedowns may contact **`omarvio.official@gmail.com`** with package ID and ownership verification for prompt action.
 
 ## 5. Warranty Disclaimer & Limitation of Liability
-- Software indexed from upstream projects is provided **"as is"** without warranties beyond our automated link, signature, and origin safety screening. OMARVIO is not liable for device misconfiguration, third-party upstream outages, or incompatible third-party OS updates.
-
-## 6. Updates to These Terms
-- These Terms & Conditions may be updated to reflect new security safeguards, platform capabilities, or legal requirements. Updated releases automatically synchronize these terms to both the web platform and the public release documentation.
+- Upstream third-party packages are provided **"as is"** under their respective open-source or vendor licenses. While OMARVIO performs automated origin, manifest, and checksum verification, OMARVIO GLOBAL LTD. is not liable for upstream vendor outages or misconfigured host systems.
