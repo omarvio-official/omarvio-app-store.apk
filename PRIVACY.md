@@ -1,39 +1,40 @@
-# OMARVIO App Store — Privacy Policy
+# OMARVIO App Store — Multi-Platform Privacy Policy & Desktop Privacy Shield
 
 **Effective Date:** December 2026
+**Publisher:** OMARVIO GLOBAL LTD.
 **Official Web Store:** [https://omarvio-app.pages.dev](https://omarvio-app.pages.dev)
-**Package ID:** `app.omarvio.appstore`
+**Package / App ID:** `app.omarvio.appstore`
 **Contact:** `omarvio.official@gmail.com`
 
-OMARVIO App Store is engineered around a strict **Zero-Telemetry, Zero-Ad-Tracking, Privacy-First** architecture across Android, Windows, Linux, and Web (PWA).
+OMARVIO App Store is built around a verifiable **Zero-Telemetry, Zero-Ad-Tracking, Privacy-First** guarantee across **Android**, **Windows**, **Linux**, and **Web (PWA)**.
 
 ---
 
-## 1. Information We Do NOT Collect
-- **No Advertising IDs or Ad SDKs:** Neither the web storefront nor the Android APK embeds third-party advertising networks, fingerprinting scripts, or cross-app tracking SDKs.
-- **No Personal Surveillance:** We do not collect, harvest, sell, rent, or trade your contacts, SMS messages, call logs, precise GPS location, photos, camera feed, microphone audio, or private browsing history.
-- **No Mandatory Account Required:** Visitors can browse, search, verify checksums, and download apps freely without creating a personal account.
+## 1. Zero Information Collection Commitment
+- **Zero Advertising IDs or Ad SDKs:** No advertising networks, cross-app behavioral trackers, third-party analytics beacons, or device fingerprinting scripts exist in any OMARVIO client or web build.
+- **Zero Personal Surveillance:** We never collect, read, harvest, sell, or share Contacts, SMS, Call Logs, precise GPS location, Camera feeds, Microphone audio, or desktop user files.
+- **Anonymous Public Access:** Browsing, searching `68,000+` verified apps, inspecting SHA-256 hashes, and downloading installers require no user account.
 
-## 2. Minimal Android Device Permissions
-The official OMARVIO Android APK (`app.omarvio.appstore`) requests **only** the minimal permissions strictly required for an app store to function:
-- `INTERNET` & `ACCESS_NETWORK_STATE` — fetch live catalog listings and download user-requested packages.
-- `REQUEST_INSTALL_PACKAGES` — hand off a downloaded `.apk` to Android's native Package Installer strictly when you tap **Install**.
-- `POST_NOTIFICATIONS` *(optional, Android 13+)* — show native download progress and completion notifications.
-- **Never Requested:** Contacts, SMS, Call Logs, Location, Camera, Microphone, Storage-wide background scanning, or Accessibility Services.
+## 2. Windows & Linux Desktop Privacy Shield (`.exe` / `.msi` / `.AppImage` / `.deb`)
+Our Windows (`WebView2`) and Linux (`WebKitGTK`) native desktop clients enforce strict local isolation:
+- **Origin-Pinned CSP Sandbox:** Native desktop containers enforce `default-src 'self'` and allow network requests exclusively to `https://omarvio-app.pages.dev`.
+- **Zero Background Services:** No background updaters, startup telemetry agents, tray listeners, or scheduled tasks run when the application is closed.
+- **Zero Registry & Filesystem Scanning:** The app never enumerates installed programs, browser profiles, Windows Registry hives, or personal user directories (`Documents`, `Pictures`, `Desktop`). File writes are restricted to installers you explicitly download to your Downloads folder.
+- **Disabled DevTools & Admin Gateways in Production:** Store administration panels and private infrastructure routes remain strictly blocked inside consumer desktop binaries.
 
-## 3. On-Device Storage & User Control
-- Theme preference (Light/Dark), interface language, search history, bookmarked apps, and downloaded package vault metadata are stored **locally on your device**.
-- You can erase your local search history, temporary cache, and saved files anytime from **Settings -> Clear Cache / Local File Manager**.
+## 3. Minimal Android Permissions (`.apk`)
+- Uses solely **`INTERNET`**, **`ACCESS_NETWORK_STATE`**, user-initiated **`REQUEST_INSTALL_PACKAGES`**, and optional **`POST_NOTIFICATIONS`** for download progress.
+- Never requests Contacts, SMS, Phone/Call Logs, Precise Location, Camera, Microphone, Bluetooth scanning, or Accessibility Services.
 
-## 4. Network & Edge Security Processing
-- When you browse `omarvio-app.pages.dev` or request a package download, standard transient HTTP connection metadata (such as IP address, country/edge node, and User-Agent) is inspected momentarily at the Cloudflare edge strictly to block automated DDoS floods, exploit scanners, and abuse bots.
-- Optional user actions (such as posting an app review or registering a guest profile) store only the non-sensitive fields you explicitly submit.
+## 4. On-Device Data Storage & Instant Erasure
+- Language, Light/Dark theme, saved bookmarks, search history, and local download vault records are stored strictly on your device (`localStorage` / sandboxed app storage).
+- Users can permanently wipe local history, cache, and downloaded installers anytime from **Settings -> Clear Cache / Local File Manager**.
 
-## 5. Third-Party Upstream Downloads
-- Packages indexed in OMARVIO link directly to verified official origins (such as F-Droid, GitHub Releases, Flathub, IzzyOnDroid, or official vendor CDNs). Once you open an external web app or install an upstream third-party package, that individual developer's own privacy policy governs their software.
+## 5. Edge Abuse & DDoS Protection
+- Requests routed through `omarvio-app.pages.dev` undergo transient Cloudflare edge rate-limiting and automated bot-shield checks strictly to block DDoS attacks, credential brute-forcing, and automated scrapers.
 
-## 6. Strict Consumer / Admin Isolation
-- Store administration tools and developer review portals are strictly disabled inside the public consumer APK and exist solely behind authenticated web security controls.
+## 6. Third-Party Upstream Packages
+- Indexed third-party packages link directly to verified upstream origins (F-Droid, GitHub Releases, Flathub, official vendor CDNs). Once installed, third-party apps are governed by their respective upstream developers' privacy policies.
 
-## 7. Contact for Privacy Inquiries
-For any privacy question, data removal request, or verification inquiry, contact **`omarvio.official@gmail.com`**.
+## 7. Contact & Data Requests
+For privacy questions, compliance inquiries, or data removal requests, email **`omarvio.official@gmail.com`**.
