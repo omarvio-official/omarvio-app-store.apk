@@ -23,7 +23,7 @@
 | **Windows (10 / 11 x64 — Enterprise)** | `omarvio-app-store-windows-x64.msi` | [Download .MSI](https://github.com/omarvio-official/omarvio-app-store.apk/releases/latest/download/omarvio-app-store-windows-x64.msi) | Managed Windows MSI deployment |
 | **Linux (x86_64 — Portable)** | `omarvio-app-store-linux-x86_64.AppImage` | [Download .AppImage](https://github.com/omarvio-official/omarvio-app-store.apk/releases/latest/download/omarvio-app-store-linux-x86_64.AppImage) | `.AppImage`, `.deb`, `.rpm`, `.flatpakref` |
 | **Linux (Debian / Ubuntu amd64)** | `omarvio-app-store-linux-amd64.deb` | [Download .DEB](https://github.com/omarvio-official/omarvio-app-store.apk/releases/latest/download/omarvio-app-store-linux-amd64.deb) | Native `apt` / `dpkg` package |
-| **Web (All Browsers & iOS/macOS)** | Instant Web PWA | [Open Web App](https://omarvio-app.pages.dev) | Zero-install Progressive Web App |
+| **Web (All Modern Browsers)** | Instant Web PWA | [Open Web App](https://omarvio-app.pages.dev) | Zero-install Progressive Web App |
 
 ---
 
